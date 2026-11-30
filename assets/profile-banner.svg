@@ -1,26 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Richard Effah Yeboah — Full-stack developer</title>
-<desc id="desc">Building software for real businesses. Commerce, operations, and reliable systems.</desc>
-<defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#17263b"/></linearGradient>
-<linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a5b4fc" stroke-opacity=".07"/></pattern>
-</defs>
-<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="340" rx="22" fill="url(#grid)"/>
-<rect x="54" y="52" width="42" height="4" rx="2" fill="#5eead4"/>
-<text x="110" y="60" fill="#5eead4" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">RICHARDEYEBOAH / BUILDING WITH INTENT</text>
-<text x="54" y="133" fill="#f8fafc" font-family="Arial, sans-serif" font-size="49" font-weight="700">Richard Effah Yeboah</text>
-<text x="56" y="181" fill="#d5deea" font-family="Arial, sans-serif" font-size="25">Software for real businesses.</text>
-<text x="56" y="217" fill="#97abc4" font-family="Arial, sans-serif" font-size="19">Full-stack development · Commerce · Reliable systems</text>
-<rect x="56" y="264" width="358" height="32" rx="16" fill="#5eead4" fill-opacity=".09" stroke="#5eead4" stroke-opacity=".3"/>
-<circle cx="75" cy="280" r="4" fill="#5eead4"/>
-<text x="89" y="285" fill="#bff9ed" font-family="Arial, sans-serif" font-size="14">CS @ Grambling State University · Class of 2028</text>
-<g fill="none" stroke="url(#accent)" stroke-width="2">
-<rect x="890" y="65" width="235" height="205" rx="18" opacity=".4"/>
-<path d="M934 122l-23 23 23 23m144-46 23 23-23 23m-59-36-24 54" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M932 218h64m14 0h31m14 0h28" opacity=".6"/>
-<path d="M850 170h40m235 0h38M1007 25v40m0 205v44" opacity=".35"/>
-</g>
-<g fill="#5eead4"><circle cx="850" cy="170" r="4"/><circle cx="1163" cy="170" r="4"/><circle cx="1007" cy="25" r="4"/><circle cx="1007" cy="314" r="4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Richard Effah Yeboah</title>
+  <desc id="desc">Computer Science student building reliable commerce software and distributed systems.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141210"/>
+      <stop offset="55%" stop-color="#1a1714"/>
+      <stop offset="100%" stop-color="#0f0e0c"/>
+    </linearGradient>
+    <linearGradient id="wash" x1="0.7" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CE1126" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#CE1126" stop-opacity="0.12"/>
+    </linearGradient>
+    <pattern id="rules" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0" stroke="#F5E6C8" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#surface)"/>
+  <rect width="1200" height="360" fill="url(#wash)"/>
+  <rect width="1200" height="360" fill="url(#rules)"/>
+
+  <!-- brand rail -->
+  <rect x="0" y="0" width="6" height="360" fill="#CE1126"/>
+
+  <!-- top meta -->
+  <text x="56" y="58" fill="#C9A227" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4.5">GRAMBLING STATE · CS · 2028</text>
+
+  <!-- name as hero -->
+  <text x="54" y="148" fill="#F7F2EA" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700">Richard Effah Yeboah</text>
+
+  <!-- utility line -->
+  <text x="56" y="198" fill="#D8CFC2" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22">Reliable commerce software. Systems that recover.</text>
+  <text x="56" y="234" fill="#8F877A" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16">TypeScript · React · Swift · Java · PostgreSQL · Stripe</text>
+
+  <!-- status chip: sharp corners, not pill -->
+  <rect x="56" y="278" width="292" height="36" fill="#CE1126" fill-opacity="0.12" stroke="#CE1126" stroke-opacity="0.55"/>
+  <rect x="56" y="278" width="4" height="36" fill="#CE1126"/>
+  <text x="74" y="301" fill="#F3D5D8" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14">Open to software engineering internships</text>
+
+  <!-- right: architecture diagram (checkout → pay → fulfill / raft) -->
+  <g transform="translate(780,70)" fill="none" stroke-linecap="square">
+    <!-- frame -->
+    <rect x="0" y="0" width="360" height="220" stroke="#3A342E" stroke-width="1.5"/>
+    <rect x="12" y="12" width="336" height="196" stroke="#2A2621" stroke-width="1"/>
+
+    <!-- nodes -->
+    <rect x="40" y="48" width="88" height="36" fill="#1F1C18" stroke="#CE1126" stroke-width="1.5"/>
+    <text x="84" y="71" text-anchor="middle" fill="#F7F2EA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">CHECKOUT</text>
+
+    <rect x="196" y="48" width="88" height="36" fill="#1F1C18" stroke="#C9A227" stroke-width="1.5"/>
+    <text x="240" y="71" text-anchor="middle" fill="#F7F2EA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PAYMENT</text>
+
+    <rect x="118" y="132" width="88" height="36" fill="#1F1C18" stroke="#8F877A" stroke-width="1.5"/>
+    <text x="162" y="155" text-anchor="middle" fill="#F7F2EA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">FULFILL</text>
+
+    <!-- edges -->
+    <path d="M128 66 H196" stroke="#5C5349" stroke-width="1.5"/>
+    <path d="M240 84 V114 H162 V132" stroke="#5C5349" stroke-width="1.5"/>
+    <path d="M84 84 V114 H162" stroke="#5C5349" stroke-width="1.5"/>
+
+    <!-- small raft cluster -->
+    <circle cx="300" cy="168" r="10" stroke="#C9A227" stroke-width="1.5"/>
+    <circle cx="328" cy="152" r="8" stroke="#8F877A" stroke-width="1.25"/>
+    <circle cx="328" cy="184" r="8" stroke="#8F877A" stroke-width="1.25"/>
+    <path d="M309 163 L321 155 M309 173 L321 181" stroke="#5C5349" stroke-width="1"/>
+    <text x="300" y="206" text-anchor="middle" fill="#8F877A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1">RAFT</text>
+  </g>
 </svg>
