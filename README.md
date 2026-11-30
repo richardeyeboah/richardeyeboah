@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Richard Effah Yeboah — reliable commerce software and systems that recover" width="100%" />
+  <img src="./assets/banner.svg" alt="Richard Effah Yeboah — reliable commerce software and systems that recover" width="100%" />
 </p>
 
 <p align="center">
