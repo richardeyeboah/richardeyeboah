@@ -39,10 +39,10 @@ https://github.com/user-attachments/assets/dc12ddce-c965-4ef6-9ab4-46bf61bf3366
 
 ---
 
-### Kintampo African Market
-**Production grocery commerce · Next.js · TypeScript · PostgreSQL · Stripe · SwiftUI**
+### E-Commerce & Order Management
+**Production commerce platform · Next.js · TypeScript · PostgreSQL · Stripe · SwiftUI**
 
-Live storefront for an African & Caribbean grocery retailer: catalog, accounts, pickup, shipping, staff tools, and native customer/manager apps.
+Full-stack grocery commerce: catalog, accounts, pickup, shipping, staff dashboard, and native customer/manager apps.
 
 - Server-owned prices, tax classes, frozen checkout quotes
 - Idempotent Stripe webhook fulfillment + atomic inventory RPCs
