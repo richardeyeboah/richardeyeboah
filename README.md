@@ -16,9 +16,9 @@
   <img src="./assets/divider.svg" alt="" width="420" />
 </p>
 
-I build software that money and inventory have to trust.
+I build software that money, inventory, and models have to trust.
 
-Computer Science at **Grambling State University** (May 2028). Most of my time goes into production commerce: server-authoritative checkout, Stripe fulfillment that stays idempotent, and native apps that share the same API contracts. On the systems side: Raft, durable recovery, and tests that prove failure modes—not just happy paths.
+Computer Science at **Grambling State University** (May 2028). I ship production commerce, distributed systems that survive failure, and AI tooling that turns raw data into decisions—then I write the tests that prove it.
 
 ---
 
@@ -64,6 +64,15 @@ Shared stock, parts and labor sales, customer balances, receipts, and reporting�
 
 ---
 
+### CampaignIQ
+**AI marketing analytics · Python**
+
+Campaign performance insights, trend summaries, underperforming-audience detection, and actionable recommendations from marketing data.
+
+[Repository](https://github.com/richardeyeboah/CampaignIQ)
+
+---
+
 ### Emergency Department Simulator
 **Java 21 · Swing · priority triage**
 
@@ -73,29 +82,47 @@ Ten rooms, live timers, priority queues, and automated tests around intake and r
 
 ---
 
-## Stack
+## Skills & techniques
 
-| Layer | Tools |
-|------|--------|
-| Languages | TypeScript · Java · Swift · Python · SQL |
-| Applications | React · Next.js · SwiftUI · Node.js |
-| Data & payments | PostgreSQL · Supabase · Stripe · RocksDB |
-| Cloud & pipelines | Vercel · Docker · Kubernetes · GitHub Actions |
-| Systems | gRPC · Raft |
-| Verification | Playwright · Vitest · JUnit |
+### Languages
+`TypeScript` `Java` `Swift` `Python` `SQL` `JavaScript` `PLpgSQL` `Shell`
+
+### Product surfaces
+`React` `Next.js` `SwiftUI` `Node.js` `REST APIs` `App Router` `Responsive UI`
+
+### Data & money paths
+`PostgreSQL` `Supabase` `Stripe` `RocksDB` `Atomic RPCs` `Row-level security` `Offline sync`
+
+### Distributed systems
+`Raft consensus` `Leader election` `Majority commit` `gRPC` `Protocol Buffers` `Snapshots` `Persistent recovery` `Retry-safe sessions` `Failover demos`
+
+### Commerce engineering
+`Server-authoritative pricing` `Idempotent webhooks` `PaymentIntent constraints` `Frozen checkout quotes` `Tax classes` `Partial refunds` `Inventory restock` `Receipt / label PDFs`
+
+### AI & applied ML
+`Python analytics pipelines` `Campaign insight generation` `Trend summarization` `Audience underperformance detection` `Recommendation output` `AI-assisted product shipping` `Prompted engineering judgment with verification`
+
+### Cloud, pipelines & delivery
+`Docker` `Kubernetes` `GitHub Actions` `CI/CD gates` `Vercel` `Supabase cloud` `Environment isolation` `Staging vs production discipline`
+
+### Verification
+`Playwright` `Vitest` `JUnit` `Failure-mode testing` `Benchmark methodology` `Typecheck / lint / build gates` `Native regression scripts`
+
+### Systems craft
+`Idempotency` `Exactly-once-ish fulfillment patterns` `Trust boundaries` `API contracts across web + iOS` `Observability-minded debugging` `Technical debt tracking`
 
 ---
 
 ## Elsewhere
 
-- ColorStack & NSBE — peer study groups, workshops, interview prep
-- Headstarter fellowship — shipped multiple full-stack products under tight deadlines
+- **Headstarter fellowship** — shipped multiple full-stack and AI products under tight deadlines
+- **ColorStack & NSBE** — peer study groups, workshops, interview prep
 
 ---
 
 <p align="center">
   <strong>Seeking software engineering internships</strong><br />
-  Full-stack · backend · systems<br /><br />
+  Full-stack · backend · systems · applied AI<br /><br />
   <a href="https://www.linkedin.com/in/richyeff">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:kkras5050@gmail.com">Email</a>
