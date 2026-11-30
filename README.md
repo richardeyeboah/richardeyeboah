@@ -80,8 +80,9 @@ Ten rooms, live timers, priority queues, and automated tests around intake and r
 | Languages | TypeScript · Java · Swift · Python · SQL |
 | Applications | React · Next.js · SwiftUI · Node.js |
 | Data & payments | PostgreSQL · Supabase · Stripe · RocksDB |
-| Systems | gRPC · Raft · Docker · Kubernetes |
-| Verification | Playwright · Vitest · JUnit · GitHub Actions |
+| Cloud & pipelines | Vercel · Docker · Kubernetes · GitHub Actions |
+| Systems | gRPC · Raft |
+| Verification | Playwright · Vitest · JUnit |
 
 ---
 
